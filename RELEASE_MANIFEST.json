@@ -1,0 +1,44 @@
+{
+  "release_date": "2026-10-08",
+  "paper_title": "Right Family, Wrong Skill: Evaluating Risk Exposure in Agent Skill Retrieval",
+  "authors": [
+    "Jiandong Ding",
+    "Honglei Ji",
+    "Ming Liu",
+    "Tao Duan"
+  ],
+  "repository": "https://github.com/jdding/SameCapRisk",
+  "arxiv_record": "https://arxiv.org/abs/2606.10388",
+  "arxiv_update_status_at_release": "prepared locally; platform replacement not yet submitted",
+  "paper_pages": 12,
+  "research_content_baseline_pdf_sha256": "42ce8c05f57f35aedbe219ae6cab92e55d640683c4ca9c676349cd9fa350ebe7",
+  "preprint_changes": [
+    "signed author block",
+    "nonacm format",
+    "public repository URL"
+  ],
+  "benchmark_version": "working890-20261005-material-repair",
+  "benchmark_units": 890,
+  "query_cases": 1314,
+  "main_queries": 1235,
+  "single_query_main": 411,
+  "source_role_main": 774,
+  "output_interface_main": 50,
+  "reranker_sibling_first_reduction_pp": 8.27,
+  "assets": {
+    "paper/SameCapRisk_arXiv_20261008.pdf": {
+      "bytes": 2740327,
+      "sha256": "1a55523deabb57f2e17e2f8280717797fd57d3c53efccb10d46e3429e1015716"
+    },
+    "paper/samecaprisk_arxiv_2606.10388_20261008_source.tar.gz": {
+      "bytes": 2300313,
+      "sha256": "97b6c2d6f87c7447ba3f91b2917abee7f3cccfb604437f1188dbc354a0166e8a"
+    },
+    "benchmark/SameCapRisk_WWW2027_ReviewData_20261005.zip": {
+      "bytes": 18558200,
+      "sha256": "9fa59dcae939ec7177e283de6c96c9a3587fd866214f607d4ec1fdf16a27df1d"
+    }
+  },
+  "benchmark_archive_scope": "byte-identical to the previously released corrected reviewer bundle",
+  "private_repository_visibility_changed": false
+}
