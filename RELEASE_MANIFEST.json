@@ -8,6 +8,8 @@
     "Tao Duan"
   ],
   "repository": "https://github.com/jdding/SameCapRisk",
+  "original_software_and_documentation_license": "MIT",
+  "third_party_terms": "retained in benchmark bundle and LaTeX source notices",
   "arxiv_record": "https://arxiv.org/abs/2606.10388",
   "arxiv_update_status_at_release": "prepared locally; platform replacement not yet submitted",
   "paper_pages": 12,
